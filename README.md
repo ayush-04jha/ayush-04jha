@@ -2,7 +2,6 @@
 
 🎓 B.Tech CSE Student
 💻 Full Stack Developer (MERN)
-🏆 Competitive Programmer
 
 ## Tech Stack
 - C++
